@@ -1,0 +1,516 @@
+/* Import Google Font */
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap');
+
+:root {
+    --primary: #1a4d2e;
+    --primary-light: #2e7d32;
+    --secondary: #f5a623;
+    --accent: #e67e22;
+    --light-bg: #f0f4f0;
+    --dark: #1e1e1e;
+    --text-muted: #5a6b5a;
+    --shadow: 0 8px 30px rgba(0, 0, 0, 0.12);
+    --radius: 16px;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Poppins', sans-serif;
+    background-color: var(--light-bg);
+    color: var(--dark);
+    line-height: 1.6;
+}
+
+a {
+    text-decoration: none;
+}
+
+/* Navbar */
+.navbar-custom {
+    background: white !important;
+    box-shadow: 0 2px 20px rgba(0,0,0,0.06);
+    padding: 0.8rem 0;
+}
+.navbar-custom .navbar-brand {
+    font-weight: 700;
+    font-size: 1.6rem;
+    color: var(--primary) !important;
+    letter-spacing: -0.5px;
+}
+.navbar-custom .navbar-brand i {
+    color: var(--secondary);
+    margin-right: 8px;
+}
+.navbar-custom .nav-link {
+    font-weight: 500;
+    color: var(--dark) !important;
+    margin: 0 0.5rem;
+    transition: color 0.2s;
+}
+.navbar-custom .nav-link:hover {
+    color: var(--primary) !important;
+}
+.navbar-custom .nav-link.active {
+    color: var(--primary) !important;
+    border-bottom: 2px solid var(--secondary);
+}
+
+/* Hero */
+.hero {
+    background: linear-gradient(135deg, #0d2b1a 0%, #1a4d2e 50%, #2e7d32 100%);
+    color: white;
+    padding: 4rem 0 5rem;
+    position: relative;
+    overflow: hidden;
+}
+.hero::after {
+    content: '';
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    right: 0;
+    height: 120px;
+    background: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 1440 320'%3E%3Cpath fill='%23f0f4f0' fill-opacity='1' d='M0,224L48,213.3C96,203,192,181,288,181.3C384,181,480,203,576,218.7C672,235,768,245,864,229.3C960,213,1056,171,1152,160C1248,149,1344,171,1392,181.3L1440,192L1440,320L1392,320C1344,320,1248,320,1152,320C1056,320,960,320,864,320C768,320,672,320,576,320C480,320,384,320,288,320C192,320,96,320,48,320L0,320Z'/%3E%3C/svg%3E") no-repeat bottom;
+    background-size: cover;
+}
+.hero-content {
+    position: relative;
+    z-index: 2;
+    text-align: center;
+    max-width: 800px;
+    margin: 0 auto;
+}
+.hero-content h1 {
+    font-weight: 700;
+    font-size: 3.2rem;
+    margin-bottom: 0.5rem;
+}
+.hero-content h1 span {
+    color: var(--secondary);
+}
+.hero-content .subtitle {
+    font-size: 1.2rem;
+    font-weight: 300;
+    opacity: 0.9;
+    margin-bottom: 2rem;
+}
+
+/* Sections */
+.section-title {
+    font-weight: 700;
+    font-size: 2.2rem;
+    color: var(--primary);
+    margin-bottom: 0.5rem;
+}
+.section-subtitle {
+    color: var(--text-muted);
+    margin-bottom: 2rem;
+}
+
+/* Cards régions */
+.card-region {
+    border: none;
+    border-radius: var(--radius);
+    overflow: hidden;
+    box-shadow: var(--shadow);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    background: white;
+    height: 100%;
+}
+.card-region:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 16px 40px rgba(0,0,0,0.15);
+}
+.card-region img {
+    height: 220px;
+    object-fit: cover;
+    width: 100%;
+}
+.card-region .card-body {
+    padding: 1.5rem;
+}
+.card-region .card-title {
+    font-weight: 600;
+    color: var(--primary);
+}
+.card-region .card-text {
+    color: var(--text-muted);
+    font-size: 0.95rem;
+}
+.card-region .btn-outline-primary {
+    color: var(--primary);
+    border-color: var(--primary);
+}
+.card-region .btn-outline-primary:hover {
+    background: var(--primary);
+    color: white;
+}
+
+/* Features */
+.feature-icon {
+    font-size: 2.5rem;
+    color: var(--secondary);
+    margin-bottom: 1rem;
+}
+
+/* Footer */
+.footer {
+    background: #0d2b1a;
+    color: #cbd5e1;
+    padding: 2.5rem 0 1.5rem;
+}
+.footer a {
+    color: #a0b8a0;
+    transition: color 0.2s;
+}
+.footer a:hover {
+    color: white;
+}
+.footer .brand {
+    font-size: 1.5rem;
+    font-weight: 700;
+    color: white;
+}
+.footer .brand i {
+    color: var(--secondary);
+}
+
+/* Page réservation - trajet card */
+.trajet-card {
+    background: white;
+    border-radius: var(--radius);
+    box-shadow: var(--shadow);
+    padding: 1.2rem 1.5rem;
+    margin-bottom: 1rem;
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    transition: box-shadow 0.2s;
+}
+.trajet-card:hover {
+    box-shadow: 0 8px 25px rgba(0,0,0,0.1);
+}
+.trajet-card .info {
+    flex: 1;
+}
+.trajet-card .info h5 {
+    font-weight: 600;
+    color: var(--primary);
+}
+.trajet-card .info .badge {
+    background: var(--secondary);
+    color: white;
+}
+.trajet-card .btn-select {
+    background: var(--primary);
+    color: white;
+    border-radius: 40px;
+    padding: 0.4rem 1.5rem;
+    font-weight: 500;
+    border: none;
+}
+.trajet-card .btn-select:hover {
+    background: var(--primary-light);
+}
+
+/* Sièges */
+.seat-grid {
+    display: grid;
+    grid-template-columns: repeat(5, 1fr);
+    gap: 0.7rem;
+    max-width: 380px;
+    margin: 0 auto;
+}
+.seat {
+    padding: 0.5rem 0;
+    border-radius: 8px;
+    text-align: center;
+    font-weight: 600;
+    font-size: 0.9rem;
+    cursor: pointer;
+    transition: all 0.15s;
+    background: #e9ecef;
+    border: 1px solid #ced4da;
+}
+.seat.disponible:hover {
+    background: #a5d6a7;
+    transform: scale(1.02);
+}
+.seat.reserve {
+    background: #f8d7da;
+    border-color: #f5c2c7;
+    color: #842029;
+    cursor: not-allowed;
+}
+.seat.selected {
+    background: var(--primary);
+    color: white;
+    border-color: var(--primary);
+}
+.seat.selected:hover {
+    background: var(--primary-light);
+}
+
+/* Admin sidebar */
+.sidebar {
+    background-color: #1a4d2e;
+    min-height: 100vh;
+    padding: 1rem;
+}
+.sidebar .nav-link {
+    color: #cbd5e1;
+}
+.sidebar .nav-link:hover,
+.sidebar .nav-link.active {
+    color: white;
+    background-color: #2e7d32;
+    border-radius: 0.5rem;
+}
+
+/* Animations */
+.fade-in {
+    opacity: 0;
+    transform: translateY(30px);
+    animation: fadeInUp 0.6s ease forwards;
+}
+@keyframes fadeInUp {
+    to { opacity: 1; transform: translateY(0); }
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+    .hero-content h1 {
+        font-size: 2.2rem;
+    }
+    .trajet-card {
+        flex-direction: column;
+        align-items: stretch;
+    }
+    .trajet-card .btn-select {
+        margin-top: 0.5rem;
+    }
+    .seat-grid {
+        grid-template-columns: repeat(4, 1fr);
+    }
+}
+/* Hero buttons */
+.hero .btn-light {
+    background: white;
+    color: #1a4d2e;
+    font-weight: 600;
+    border: none;
+    box-shadow: 0 8px 20px rgba(0,0,0,0.15);
+    transition: all 0.3s ease;
+}
+.hero .btn-light:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 12px 28px rgba(0,0,0,0.25);
+    background: #f8f9fa;
+}
+.hero .btn-outline-light {
+    border-width: 2px;
+    font-weight: 600;
+    transition: all 0.3s ease;
+}
+.hero .btn-outline-light:hover {
+    transform: translateY(-3px);
+    background: rgba(255,255,255,0.15);
+    box-shadow: 0 8px 20px rgba(0,0,0,0.15);
+}
+/* Ajustements pour les cartes régions */
+.card-region {
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+.card-region:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 16px 40px rgba(0,0,0,0.12);
+}
+.card-region img {
+    height: 200px;
+    object-fit: cover;
+    border-top-left-radius: var(--radius);
+    border-top-right-radius: var(--radius);
+}
+.card-region .card-body {
+    padding: 1.5rem;
+}
+.card-region .card-title {
+    font-weight: 700;
+    color: var(--primary);
+    font-size: 1.25rem;
+}
+.card-region .card-text {
+    color: var(--text-muted);
+    font-size: 0.95rem;
+}
+.card-region .btn-outline-primary {
+    border-radius: 30px;
+    font-weight: 500;
+    transition: all 0.2s;
+}
+.card-region .btn-outline-primary:hover {
+    background: var(--primary);
+    color: white;
+    border-color: var(--primary);
+}
+
+/* Hero buttons améliorés */
+.hero .btn-light {
+    background: white;
+    color: var(--primary);
+    font-weight: 600;
+    border: none;
+    box-shadow: 0 8px 25px rgba(0,0,0,0.15);
+    transition: all 0.3s ease;
+}
+.hero .btn-light:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 12px 30px rgba(0,0,0,0.25);
+    background: #f8f9fa;
+}
+.hero .btn-outline-light {
+    border-width: 2px;
+    font-weight: 600;
+    transition: all 0.3s ease;
+}
+.hero .btn-outline-light:hover {
+    transform: translateY(-3px);
+    background: rgba(255,255,255,0.15);
+    box-shadow: 0 8px 25px rgba(0,0,0,0.15);
+}
+/* Cartes trajets simplifiées */
+.trajet-card {
+    background: white;
+    border-radius: 12px;
+    padding: 1rem 1.5rem;
+    margin-bottom: 1rem;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.08);
+}
+.trajet-card .btn-select {
+    background: #1a4d2e;
+    color: white;
+    border: none;
+    padding: 0.4rem 1.5rem;
+    border-radius: 30px;
+}
+
+/* Sièges */
+.seat-grid {
+    display: grid;
+    grid-template-columns: repeat(5, 1fr);
+    gap: 0.5rem;
+    max-width: 350px;
+    margin: 0 auto;
+}
+.seat {
+    padding: 0.4rem 0;
+    text-align: center;
+    border-radius: 6px;
+    cursor: pointer;
+    background: #e9ecef;
+}
+.seat.disponible:hover {
+    background: #a5d6a7;
+}
+.seat.reserve {
+    background: #f8d7da;
+    cursor: not-allowed;
+}
+.seat.selected {
+    background: #1a4d2e;
+    color: white;
+}
+/* MINIBUS SPRINTER */
+.seat-grid {
+    display: grid;
+    grid-template-columns: 1fr 0.15fr 1fr;
+    gap: 0.3rem;
+    max-width: 450px;
+    margin: 0 auto;
+    padding: 0.5rem;
+    background: #f8f9fa;
+    border-radius: 12px;
+    border: 2px solid #2c3e50;
+}
+
+.seat-col {
+    display: flex;
+    flex-direction: column;
+    gap: 0.3rem;
+}
+
+.seat-col-center {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    color: #adb5bd;
+    font-weight: 700;
+    font-size: 0.8rem;
+    background: #e9ecef;
+    border-radius: 4px;
+    min-height: 30px;
+}
+
+.seat {
+    padding: 0.5rem 0;
+    text-align: center;
+    border-radius: 6px;
+    font-weight: 600;
+    font-size: 0.8rem;
+    border: 2px solid #ced4da;
+    background: white;
+    min-height: 32px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+}
+
+.seat.disponible {
+    background: #e9ecef;
+}
+.seat.disponible:hover {
+    background: #a5d6a7;
+    border-color: #388e3c;
+    transform: scale(1.05);
+}
+
+.seat.reserve {
+    background: #f8d7da;
+    border-color: #f5c2c7;
+    color: #842029;
+    cursor: not-allowed;
+    opacity: 0.6;
+}
+
+.seat.selected {
+    background: #1a4d2e;
+    color: white;
+    border-color: #1a4d2e;
+}
+
+.driver {
+    background: #1a3c2a !important;
+    color: white !important;
+    cursor: not-allowed !important;
+    border-color: #0d2b1a !important;
+    font-weight: 700 !important;
+}
+
+.copilot {
+    background: #2a5a3a !important;
+    color: white !important;
+    cursor: not-allowed !important;
+    border-color: #1a4d2e !important;
+    font-weight: 700 !important;
+}
